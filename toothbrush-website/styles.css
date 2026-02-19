@@ -1,0 +1,120 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f4fff4;
+  color: #2b472b;
+  
+}
+
+/* .navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 1em 2em;
+  background-color: #ffffff;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 1.5em;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #2b472b;
+  font-weight: bold;
+} */
+
+/* Navbar styling */
+.navbar {
+  display: flex;
+  justify-content: space-between;  /* Align items to the left */
+  align-items: center;
+  padding: 1em 2em;
+  background-color: #ffffff;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  position: relative;  /* To position elements in the navbar */
+}
+
+.logo {
+  width: 50px;  /* Set the logo size */
+  height: 50px;  /* Ensure the logo is a perfect square */
+  border-radius: 50%;  /* Make the logo circular */
+  overflow: hidden;  /* Ensure the content inside doesn't overflow the circle */
+  margin-right: 20px;  /* Add some space after the logo */
+}
+
+.logo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;  /* Ensure the image covers the circular container without distortion */
+  
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 1.5em;
+  margin-left: auto;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #2b472b;
+  font-weight: bold;
+}
+
+
+.logo {
+  font-size: 1.5em;
+  font-weight: bold;
+}
+
+.hero {
+  position: relative;
+  background-image: url('images/bamboo-forest1.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  padding: 6em 2em;
+  text-align: center;
+  color: #ffffff;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.4); /* dark overlay */
+  z-index: 0;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+}
+
+
+.hero-content h1 {
+  font-size: 3em;
+}
+
+.btn {
+  display: inline-block;
+  background-color: #4CAF50;
+  color: white;
+  padding: 1em 2em;
+  text-decoration: none;
+  border-radius: 5px;
+  margin-top: 1em;
+}
+
+footer {
+  background-color: #e0f2e0;
+  padding: 1em;
+  text-align: center;
+  font-size: 0.9em;
+}

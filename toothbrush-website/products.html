@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Shop - Bamboo Toothbrush</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<style>.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 1.5em;
+  padding: 2em;
+}
+
+.product-card {
+  background-color: white;
+  border: 1px solid #ddd;
+  padding: 1em;
+  border-radius: 8px;
+  box-shadow: 0 0 8px rgba(0,0,0,0.05);
+  text-align: center;
+  transition: transform 0.2s;
+}
+
+.product-card:hover {
+  transform: scale(1.02);
+}
+
+.product-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: contain;
+  margin-bottom: 1em;
+}
+
+.product-card h3 {
+  font-size: 1em;
+  margin-bottom: 0.5em;
+}
+
+.product-card p {
+  color: #4CAF50;
+  font-weight: bold;
+}
+
+.rating {
+  margin: 0.5em 0;
+  color: #f39c12;
+}
+
+.btn {
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  padding: 0.6em 1.2em;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+</style>
+<body>
+  <header>
+    <nav class="navbar">
+      <div class="logo">
+  <img src="images/logo.png" alt="Bamboo Toothbrush Logo">
+</div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html">Shop</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="cart.html">🛒 Cart</a></li>
+        <li><a href="login.html">Login</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="products-page">
+    <h2 style="text-align:center; margin-top: 1em;">Our Bamboo Toothbrush Collection</h2>
+    <div class="product-grid">
+
+      <!-- Product Card 1 -->
+      <div class="product-card">
+        <img src="images/toothbrush1.jpg" alt="Sea Turtle Bamboo Toothbrush">
+        <h3>Sea Turtle Plant-Based Bristles, Bamboo Toothbrushes, Soft Natural Toothbrush for Kids</h3>
+        <p>₹499 – Pack of 4</p>
+        <div class="rating">⭐ 4.4 (2.9K)</div>
+        <button class="btn">See Options</button>
+      </div>
+
+      <!-- Product Card 2 -->
+      <div class="product-card">
+        <img src="images/toothbrush2.jpg" alt="Eco Friendly Bamboo">
+        <h3>Bamboo Toothbrushes 10 Pack - BPA Free Soft Bristles, Eco-Friendly, Natural Wooden Toothbrush</h3>
+        <p>₹899 – Medium Bristles</p>
+        <div class="rating">⭐ 4.6 (3.8K)</div>
+        <button class="btn">See Options</button>
+      </div>
+
+      <div class="product-card">
+        <img src="images/toothbrush3.jpg" alt="Eco Friendly Bamboo">
+        <h3>SEVENHEAD 2 PCS Bamboo Toothbrushes Soft Bristles Wooden Toothbrushes for Adult, Natural Wooden Toothbrush</h3>
+        <p>₹149 – Medium Bristles</p>
+        <div class="rating">⭐ 4.7 (3.8K)</div>
+        <button class="btn">See Options</button>
+      </div>
+
+      <div class="product-card">
+        <img src="images/toothbrush4.jpg" alt="Eco Friendly Bamboo">
+        <h3>Eco-Friendly Natural Bamboo Charcoal Toothbrushes - Pack of 12 - Numbered - Charcoal Infused Bristles</h3>
+        <p>₹349 – Medium Bristles</p>
+        <div class="rating">⭐ 4.8 (3.8K)</div>
+        <button class="btn">See Options</button>
+      </div>
+
+      <div class="product-card">
+        <img src="images/toothbrush5.jpg" alt="Eco Friendly Bamboo">
+        <h3>Bamboo Toothbrush 10 Pack, Biodegradable, BPA-Free, Eco-Friendly, Sustainable, Natural, Organic and Pure Wooden Toothbrush</h3>
+        <p>₹849 – Medium Bristles</p>
+        <div class="rating">⭐ 4.8 (3.8K)</div>
+        <button class="btn">See Options</button>
+      </div>
+
+      <!-- Add more product-cards as needed -->
+
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2025 Bamboo Toothbrush. All rights reserved.</p>
+  </footer>
+</body>
+</html>
